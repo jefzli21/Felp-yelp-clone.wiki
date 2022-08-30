@@ -1,3 +1,4 @@
+```
 {
   business: {
     ratings: {
@@ -44,3 +45,4 @@
   },
   session: { currentUserId: 2 }
 }
+```
