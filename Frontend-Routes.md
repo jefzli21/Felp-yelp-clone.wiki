@@ -1,20 +1,20 @@
 * /
-* * splash
+  * splash
 * /login
-* * SessionForm
+  * SessionForm
 * /signup
-* * SessionForm
+  * SessionForm
 * /biz/:bizName
-* * ReviewsIndex
-* * * ReviewsIndexItem
+  * ReviewsIndex
+    * ReviewsIndexItem
 * /user_details/:userId
-* * ProfileComponent
-* * ReviewsIndex
-* * * ReviewsIndexItem
+  * ProfileComponent
+  * ReviewsIndex
+    * ReviewsIndexItem
 * /reviews/new
-* * ReviewsForm
+  * ReviewsForm
 * /reviews/:reviewId
-* * ReviewShow
+  * ReviewShow
 * /reviews/:reviewId/edit
-* * ReviewForm
+  * ReviewForm
 
