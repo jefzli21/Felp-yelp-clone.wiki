@@ -13,3 +13,20 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+# Businesses
+* index on business name, unique: true
+| column   | data type | details                   |
+|----------|-----------|---------------------------|
+| id       | bigint    | not null, primary key     |
+| business | string    | not null, indexed, unique |
+| reviews  | string    | not null                  |
+
+
+# Reviews
+* index on reviews
+| column   | data type | details                   |
+|----------|-----------|---------------------------|
+| id       | bigint    | not null, primary key     |
+| business | string    | not null, indexed, unique |
+| reviews  | string    | not null                  |
