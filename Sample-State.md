@@ -1,26 +1,40 @@
 ```
+entities:
 {
-  business: {
-    ratings: {
+    business: {
+      1:{
+        id:1,
+        bizname: "French laundry"
+      }
+      2:{
+        id:2,
+        bizname: "Chinese laundry"
+      }
+      3:{
+        id:3,
+        bizname: "Germany laundry"
+      }
 
-     }
+      },
+
     reviews: {
       1: {
         id: 1,
         body: "this restaurant is so good",
-        reviewerId: 3,
+        bizId: 3,
       },
       2: {
         id: 2,
         body: "I hate this restaurant",
-        reviewerId: 2,
+        bizId: 2,
       },
       3: {
         id: 3,
         body: "I love this dish",
-        reviewerId: 1,
+        bizId: 1,
       }
     },
+
     users: {
       1: {
         id: 1,
@@ -34,7 +48,8 @@
         id: 3,
         username: "boooo",
       }
-    },
+    }
+}
   ui: {
     loading: true/false,
     modal: true/false
