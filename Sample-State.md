@@ -22,16 +22,19 @@ entities:
         id: 1,
         body: "this restaurant is so good",
         bizId: 3,
+        reviewerId: 2
       },
       2: {
         id: 2,
         body: "I hate this restaurant",
         bizId: 2,
+        reviewerId: 3
       },
       3: {
         id: 3,
         body: "I love this dish",
         bizId: 1,
+        reviewerId: 1
       }
     },
 
