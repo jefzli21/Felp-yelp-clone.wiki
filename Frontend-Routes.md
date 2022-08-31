@@ -4,7 +4,10 @@
 * * SessionForm
 * /signup
 * * SessionForm
-* /users/:userId
+* /biz/:bizName
+* * ReviewsIndex
+* * * ReviewsIndexItem
+* /user_details/:userId
 * * ProfileComponent
 * * ReviewsIndex
 * * * ReviewsIndexItem
