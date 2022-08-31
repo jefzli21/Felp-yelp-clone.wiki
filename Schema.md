@@ -16,11 +16,12 @@
 
 # Businesses
 
-| column   | data type | details                   |
-|----------|-----------|---------------------------|
-| id       | bigint    | not null, primary key     |
-| business | string    | not null, indexed, unique |
-| reviews  | string    | not null                  |
+| column    | data type | details                   |
+|-----------|-----------|---------------------------|
+| id        | bigint    | not null, primary key     |
+| biz_name  | string    | not null, indexed, unique |
+| longitude | bigint    | not null                  |
+| latitude  | bigint    | not null                  |
 
 * index on business name, unique: true
 
@@ -31,5 +32,6 @@
 | id      | bigint    | not null, primary key     |
 | review  | string    | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
+| biz_id  | bigint    | not null, indexed, unique |
 
 * index on reviews
