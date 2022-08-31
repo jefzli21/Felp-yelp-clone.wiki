@@ -16,20 +16,20 @@
 
 # Businesses
 
-* index on business name, unique: true
-
 | column   | data type | details                   |
 |----------|-----------|---------------------------|
 | id       | bigint    | not null, primary key     |
 | business | string    | not null, indexed, unique |
 | reviews  | string    | not null                  |
 
+* index on business name, unique: true
 
 # Reviews
-* index on reviews
 
 | column  | data type | details                   |
 |---------|-----------|---------------------------|
 | id      | bigint    | not null, primary key     |
 | review  | string    | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
+
+* index on reviews
