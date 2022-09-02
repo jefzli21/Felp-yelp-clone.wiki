@@ -13,8 +13,9 @@
     * ReviewsIndexItem
 * /reviews/new
   * ReviewsForm
-* /reviews/:reviewId
-  * ReviewShow
+  * modal on review form
+  * if already exist in review user indexed.
+
 * /reviews/:reviewId/edit
   * ReviewForm
 
