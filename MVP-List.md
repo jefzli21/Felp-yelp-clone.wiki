@@ -6,8 +6,18 @@
   * Procution process
 # 4. Feature 1: Business Page(09/06-07/22)
   * User can find different restaurants and show their pages
-# 5. Feature 2: Search/Filters(09/08-09/22)
+  * business index
+  * business show page
+     * photos, dishes, general info, hours, locations
+
+# 5. Feature 2: Reviews/Ratings - CRUD(09/08-09)
+  * User can leave reviews on individual businesses and rate them
+
+# 6. Feature 3: Search/Filters(09/10-12)
   * User can search for their desired restaurant name
+  * the ability to fetch a business using the search bar from the home page
+  * return business index and filters on side bar
+  * backend filter
 # 6. Feature 3: Reviews/Ratings - CRUD(09/10-12/22)
   * User can leave reviews on individual businesses and rate them
 # 7. Feature 4: Map - Google Maps(09/13-14/22)
