@@ -13,7 +13,7 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* associations, review
+* associations: has_many : reviews
 * bonus: has_many business
 
 # Businesses
@@ -22,13 +22,18 @@
 |-----------|-----------|---------------------------|
 | id        | bigint    | not null, primary key     |
 | biz_name  | string    | not null, indexed, unique |
+| address   | text      | not null                  |
+| hours     | string    | not null                  |
+| about     | text      | not null                  |
 | longitude | bigint    | not null                  |
 | latitude  | bigint    | not null                  |
 
+
 * index on business name, unique: true
-* photo, popular dish, features, locations, hours, amenities, about, questions
 * has many reviews
-* ratings
+* has many images
+* ratings, photo, popular dishes, features, locations, hours, amenities, about, questions
+
 
 # Reviews
 
@@ -38,5 +43,18 @@
 | review  | text      | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
 | biz_id  | bigint    | not null, indexed, unique |
+
 * ratings
 
+
+# Pictures
+
+| column      | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| biz_id      | bigint    | not null              |
+| reviewer_id | bigint    | not null              |
+| img_url     | string    | not null              |
+
+* belongs to reviewers
+* belongs to businesses
