@@ -11,11 +11,8 @@
   * ProfileComponent
   * ReviewsIndex
     * ReviewsIndexItem
-* /reviews/new
+* /reviews/writereview
   * ReviewsForm
   * modal on review form
   * if already exist in review user indexed.
-
-* /reviews/:reviewId/edit
-  * ReviewForm
 
