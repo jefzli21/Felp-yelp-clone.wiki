@@ -13,6 +13,8 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* associations, review
+* bonus: has_many business
 
 # Businesses
 
@@ -24,14 +26,17 @@
 | latitude  | bigint    | not null                  |
 
 * index on business name, unique: true
+* photo, popular dish, features, locations, hours, amenities, about, questions
+* has many reviews
+* ratings
 
 # Reviews
 
 | column  | data type | details                   |
 |---------|-----------|---------------------------|
 | id      | bigint    | not null, primary key     |
-| review  | string    | not null, indexed, unique |
+| review  | text      | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
 | biz_id  | bigint    | not null, indexed, unique |
+* ratings
 
-* index on reviews
