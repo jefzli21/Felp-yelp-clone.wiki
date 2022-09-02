@@ -14,8 +14,8 @@ entities:
         id:3,
         bizname: "Germany laundry"
       }
-},
-{
+    },
+
     reviews: {
       1: {
         id: 1,
@@ -35,8 +35,8 @@ entities:
         bizId: 1,
         reviewerId: 1
       }
-},
-{
+    },
+
     users: {
       1: {
         id: 1,
@@ -50,16 +50,20 @@ entities:
         id: 3,
         username: "boooo",
       }
+    }
 }
-}
-  ui: {
+
+ui: {
     loading: true/false,
     modal: true/false
   },
-  errors: {
+
+errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["review body cannot be blank"],
   },
-  session: { currentUserId: 2 }
-}
+
+session: { currentUserId: 2 }
+
+
 ```
