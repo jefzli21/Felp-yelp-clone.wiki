@@ -56,8 +56,8 @@
 |-------------|-----------|-----------------------|
 | id          | bigint    | not null, primary key |
 | biz_id      | bigint    | not null              |
-| reviewer_id | bigint    | not null              |
+| review_id | bigint    | not null              |
 | img_url     | string    | not null              |
 
-* belongs to reviewers
+* belongs to reviews
 * belongs to businesses
