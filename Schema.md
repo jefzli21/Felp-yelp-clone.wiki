@@ -43,8 +43,11 @@
 | review  | text      | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
 | biz_id  | bigint    | not null, indexed, unique |
+| img_id  | bigint    | not null, indexed, unique |
 
-* ratings
+* belongs to a business
+* belongs to a user
+* has many images
 
 
 # Pictures
