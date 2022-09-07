@@ -25,8 +25,11 @@
 | address   | text      | not null                  |
 | hours     | string    | not null                  |
 | about     | text      | not null                  |
+| menu      | string    | not null                  |
+| features  | string    | not null                  |
 | longitude | bigint    | not null                  |
 | latitude  | bigint    | not null                  |
+
 
 
 * index on business name, unique: true
