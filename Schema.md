@@ -47,6 +47,7 @@
 |---------|-----------|---------------------------|
 | id      | bigint    | not null, primary key     |
 | review  | text      | not null, indexed, unique |
+| Rating  | bigint    | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
 | biz_id  | bigint    | not null, indexed, unique |
 
