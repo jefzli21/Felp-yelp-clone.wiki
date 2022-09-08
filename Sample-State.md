@@ -2,26 +2,57 @@
 entities:
 {
     businesses: {
-      1:{
-        id:1,
-        bizname: "French laundry",
-        address: "123 street , SF, CA 99999",
-        hours: "MWF 10am - 10pm",
-        about: "this is french laundry"
-      }
-      2:{
-        id:2,
-        bizname: "Chinese laundry",
-        address: "1234 street , SF, CA 99999",
-        hours: "MWF 10am - 10pm",
-        about: "this is Chinese laundry"
-      }
-      3:{
-        id:3,
-        bizname: "Germany laundry",
-        address: "12345 street , SF, CA 99999",
-        hours: "MWF 10am - 10pm",
-        about: "this is Germany laundry"
+      4:{
+        id:4,
+        biz_name: 'McDonalds',
+        biz_type: 'fast food',
+        address: '123 clown street, CA 90024',
+        hours: 'M-T-W-Th-F, 10am - 10pm',
+        about: 'we make you happy and obese',
+        feature: 'disability, air condition, accessible ramp',
+        phone: 123456789,
+        owner_id: 3,
+        long: 100,
+        lat: 100
+      },
+      4:{
+        id:4,
+        biz_name: 'McDonalds',
+        biz_type: 'fast food',
+        address: '123 clown street, CA 90024',
+        hours: 'M-T-W-Th-F, 10am - 10pm',
+        about: 'we make you happy and obese',
+        feature: 'disability, air condition, accessible ramp',
+        phone: 123456789,
+        owner_id: 3,
+        long: 100,
+        lat: 100
+      },
+      4:{
+        id:4,
+        biz_name: 'McDonalds',
+        biz_type: 'fast food',
+        address: '123 clown street, CA 90024',
+        hours: 'M-T-W-Th-F, 10am - 10pm',
+        about: 'we make you happy and obese',
+        feature: 'disability, air condition, accessible ramp',
+        phone: 123456789,
+        owner_id: 3,
+        long: 100,
+        lat: 100
+      },
+      4:{
+        id:4,
+        biz_name: 'McDonalds',
+        biz_type: 'fast food',
+        address: '123 clown street, CA 90024',
+        hours: 'M-T-W-Th-F, 10am - 10pm',
+        about: 'we make you happy and obese',
+        feature: 'disability, air condition, accessible ramp',
+        phone: 123456789,
+        owner_id: 3,
+        long: 100,
+        lat: 100
       }
     },
 
@@ -62,28 +93,7 @@ entities:
         id: 3,
         username: "boooo",
       }
-    },
-    Pictures: {
-      1: {
-        id: 1,
-        biz_id: 1, 
-        review_id: 3,
-        img_url: "this/a/picture"
-      },
-      2: {
-        id: 2,
-        biz_id: 2, 
-        review_id: 2,
-        img_url: "this/a/picture1"
-      },
-      3: {
-        id: 3,
-        biz_id: 3, 
-        review_id: 1,
-        img_url: "this/a/picture2"
-      }
     }
-
 }
 
 ui: {
