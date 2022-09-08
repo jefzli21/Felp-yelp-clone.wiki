@@ -18,24 +18,26 @@
 
 # Businesses
 
-| column    | data type | details                   |
-|-----------|-----------|---------------------------|
-| id        | bigint    | not null, primary key     |
-| biz_name  | string    | not null, indexed, unique |
-| biz_type  | string    | not null                  |
-| address   | text      | not null                  |
-| hours     | string    | not null                  |
-| about     | text      | not null                  |
-| features  | string    | not null                  |
-| phone     | bigint    | not null                  |
-| longitude | bigint    | not null                  |
-| latitude  | bigint    | not null                  |
+| column    | data type | details                                   |
+|-----------|-----------|-------------------------------------------|
+| id        | bigint    | not null, primary key                     |
+| biz_name  | string    | not null, indexed, unique                 |
+| biz_type  | string    | not null                                  |
+| address   | text      | not null                                  |
+| hours     | string    | not null                                  |
+| about     | text      | not null                                  |
+| features  | string    | not null                                  |
+| owner_id  | bigint    | not null, foreign_key: {to_table: :users} |
+| phone     | bigint    | not null                                  |
+| longitude | bigint    | not null                                  |
+| latitude  | bigint    | not null                                  |
 
 
 
 * index on business name, unique: true
 * has many reviews
 * has many images
+* belongs to a user
 * ratings, photo, popular dishes, features, locations, hours, amenities, about, questions
 
 
@@ -47,21 +49,8 @@
 | review  | text      | not null, indexed, unique |
 | user_id | bigint    | not null, indexed, unique |
 | biz_id  | bigint    | not null, indexed, unique |
-| img_id  | bigint    | not null, indexed, unique |
 
 * belongs to a business
 * belongs to a user
 * has many images
 
-
-# Pictures
-
-| column      | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | bigint    | not null, primary key |
-| biz_id      | bigint    | not null              |
-| review_id | bigint    | not null              |
-| img_url     | string    | not null              |
-
-* belongs to reviews
-* belongs to businesses
