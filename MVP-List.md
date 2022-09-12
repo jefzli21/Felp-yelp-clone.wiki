@@ -18,8 +18,7 @@
   * the ability to fetch a business using the search bar from the home page
   * return business index and filters on side bar
   * backend filter
-# 6. Feature 3: Reviews/Ratings - CRUD(09/10-12/22)
-  * User can leave reviews on individual businesses and rate them
+
 # 7. Feature 4: Map - Google Maps(09/13-14/22)
   * User can find the location of the business through the map
 # 8. Bonus: Mark reviews funny, cool, useful, etc.
